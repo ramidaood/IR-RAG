@@ -1,0 +1,316 @@
+question,chunk_size,overlap,retriever,top_k,latency_sec,sources,answer,manual_quality_1to5,notes
+Summarize the main principles governing examinations at the University of Cambridge.,300,50,bm25,5,9.061,"['University of Cambridge assessment marking regulations.pdf#page1#chunk0', 'CHAPTER I I.pdf#page24#chunk2', 'CHAPTER I I.pdf#page59#chunk0', 'CHAPTER I I.pdf#page26#chunk1', 'Cambridge Examination Regulations.pdf#page7#chunk1']","Based on the provided documents, the main principles governing examinations at the University of Cambridge are:
+
+* The General Board's Education Committee Guidelines on Marking Standards and Classing Conventions require that institutions publicise and implement explicit, valid, and reliable principles and procedures for assessment.1
+* Faculty Boards and comparable authorities are empowered to issue details of marking standards and classing conventions to Examiners and Assessors before the end of the Full Michaelmas term preceding the examination (2018 Statutes & Ordinances p 251).2
+
+No information is available in the provided documents regarding students' unions or governing bodies, so I will not include those points in my answer.",,
+What are the key responsibilities of students during examinations according to the regulations?,300,50,bm25,5,5.194,"['Cambridge Examination Regulations.pdf#page94#chunk1', 'The disciplinary process relating to students.pdf#page2#chunk1', 'The disciplinary process relating to students.pdf#page5#chunk1', 'Cambridge Examination Regulations.pdf#page92#chunk0', 'STATUTES AND ORDINANCES.pdf#page10#chunk0']","I don't know based on the provided documents. The context only provides information about the responsibilities of exams officers and the disciplinary process relating to students, but it does not mention the key responsibilities of students during examinations according to the regulations.",,
+How does the University of Cambridge define academic misconduct?,300,50,bm25,5,9.037,"['University of Cambridge academic misconduct.pdf#page1#chunk0', 'Suspected academic misconduct.pdf#page10#chunk0', 'University of Cambridge academic misconduct.pdf#page11#chunk0', 'University of Cambridge academic misconduct.pdf#page11#chunk1', 'Suspected academic misconduct.pdf#page8#chunk1']","The University of Cambridge defines academic misconduct as a breach that is considered severe enough to warrant referral to the Office of Student Conduct Complaints and Appeals (OSCCA). According to the documents provided, academic misconduct can include plagiarism, cheating, or other forms of dishonesty in assessments.
+
+SOURCE: SOURCE: University of Cambridge academic misconduct.pdf#page1#chunk0 | file=University of Cambridge academic misconduct.pdf | page=1 - This guide explains what action to take where academic misconduct is suspected. This guidance is in line with the University’s Student Disciplinary Procedure (the Procedure).
+
+However, a specific definition or list of examples is not provided in the context.",,
+What actions are considered suspected academic misconduct during examinations?,300,50,bm25,5,11.255,"['Suspected academic misconduct.pdf#page10#chunk0', 'Suspected academic misconduct.pdf#page1#chunk0', 'University of Cambridge academic misconduct.pdf#page1#chunk0', 'Cambridge Examination Regulations.pdf#page114#chunk1', 'University of Cambridge academic misconduct.pdf#page20#chunk0']","Suspected academic misconduct during examinations includes:
+
+* Plagiarism in a student's work submitted for summative assessment (SOURCE: Suspected academic misconduct.pdf#page1#chunk0 | file=Suspected academic misconduct.pdf | page=1)
+* Breaches of academic misconduct that may be managed by the Department directly, such as minor breaches (SOURCE: Suspected academic misconduct.pdf#page10#chunk0 | file=Suspected academic misconduct.pdf | page=10)
+
+This can result in a range of outcomes, including:
+
+* The case being dismissed
+* A minor breach, where the candidate is required to re-submit an assessment for a capped mark
+* A minor breach, where marking adjustment is made, only taking account of the candidate's original work
+* Referral to OSCCA for disciplinary procedures (SOURCE: Suspected academic misconduct.pdf#page10#chunk0 | file=Suspected academic misconduct.pdf | page=10)",,
+Describe the disciplinary process relating to students accused of academic misconduct.,300,50,bm25,5,14.855,"['CHAPTER I I.pdf#page84#chunk0', 'University of Cambridge student disciplinary procedures.pdf#page28#chunk0', 'Suspected academic misconduct.pdf#page1#chunk0', 'The disciplinary process relating to students.pdf#page9#chunk0', 'University of Cambridge academic misconduct.pdf#page1#chunk0']","Based on the provided documents, the disciplinary process for students accused of academic misconduct is as follows:
+
+1. Allegations may be made by any individual or organisation, regardless of whether they are affiliated with the University (SOURCE: CHAPTER I I.pdf#page84#chunk0).
+2. The University's Student Discipline Officer assesses whether it is necessary to commission an investigation into a student's misconduct under the Student Disciplinary Procedure (SOURCE: University of Cambridge student disciplinary procedures.pdf#page28#chunk0).
+3. If an investigation is conducted, a finding of Research Misconduct may be considered a breach of the University's Rules of Behaviour for Registered Students and Formerly Registered Students (SOURCE: CHAPTER I I.pdf#page84#chunk0).
+4. The Student Discipline Officer considers the subsequent investigation report and may choose to take no further action, impose a minor sanction, or refer the case to the Discipline Committee (SOURCE: University of Cambridge student disciplinary procedures.pdf#page28#chunk0).
+5. A finding of Research Misconduct may lead to formal disciplinary sanctions, up to and including removal of University membership, removal of academic awards, and permanent exclusion (SOURCE: CHAPTER I I.pdf#page84#chunk0).
+
+Note that allegations unrelated to or having no impact on the research process do not fall under this procedure (SOURCE: CHAPTER I I.pdf#page84#chunk0).",,
+What steps are involved in the examination review procedure?,300,50,bm25,5,16.053,"['University of Cambridge examination appeals.pdf#page8#chunk0', 'Examination Review Procedure.pdf#page9#chunk0', 'CHAPTER I I.pdf#page65#chunk0', 'CHAPTER I I.pdf#page89#chunk2', 'Suspected academic misconduct.pdf#page8#chunk0']","According to the Examination Review Procedure, the steps involved in the examination review procedure can be summarized as follows:
+
+1. Processing personal data: The University will process a candidate's personal data in accordance with this policy to decide what steps can be taken in response to their request (SOURCE: Examination Review Procedure.pdf#page9#chunk0).
+2. Disclosure of personal data: Personal data will be disclosed only to those persons who need to see such data for the purposes of conducting an investigation, responding as part of an investigation, determining or recommending a resolution, or deciding what other steps can appropriately be taken (SOURCE: Examination Review Procedure.pdf#page9#chunk0).
+3. Notifying College Tutor/Graduate Tutor: The University will seek the candidate's written consent before notifying their College Tutor or Graduate Tutor that a request for examination review has been submitted (SOURCE: Examination Review Procedure.pdf#page9#chunk0).
+4. Disclosure of documentation: Documentation generated in the course of an investigation under the procedure will be disclosed in full to the candidate except where information relates to an individual who has not consented to the disclosure of personal data (SOURCE: Examination Review Procedure.pdf#page9#chunk0).
+
+Note that there is no explicit description of a step-by-step process for examination review in the provided documents. However, based on the text, it appears that the University will follow these steps as part of the procedure.
+
+I don't know based on the provided documents whether these steps are exhaustive or if additional steps are involved in the examination review procedure.",,
+What is the process for making an enquiry about examination results?,300,50,bm25,5,12.822,"['Enquiries about results, and marks on scripts.pdf#page2#chunk2', 'Cambridge Examination Regulations.pdf#page144#chunk0', 'Cambridge Examination Regulations.pdf#page131#chunk0', 'Cambridge Examination Regulations.pdf#page132#chunk2', 'Guidance on post-results checks.pdf#page5#chunk0']","To make an enquiry about examination results, follow these steps:
+
+1. Submit enquiries about results online through Direct using the ""Enquiries about results"" tab (SOURCE: Cambridge Examination Regulations.pdf#page131#chunk0 | file=Cambridge Examination Regulations.pdf | page=131).
+2. If you need to submit an enquiry for 'NO RESULT' or 'PENDING' outcomes, visit the 'Administer Exams' section of Direct and click on the 'Enquiries about results' tab (SOURCE: Cambridge Examination Regulations.pdf#page131#chunk0 | file=Cambridge Examination Regulations.pdf | page=131).
+3. For Associate Centres, submit enquiries through their Cambridge Associate using Direct (SOURCE: Cambridge Examination Regulations.pdf#page131#chunk0 | file=Cambridge Examination Regulations.pdf | page=131).
+
+Note that enquires will be processed in the order they are received (SOURCE: Cambridge Examination Regulations.pdf#page131#chunk0 | file=Cambridge Examination Regulations.pdf | page=131).",,
+Under what circumstances can a student appeal an examination result?,300,50,bm25,5,9.499,"['Guidance on post-results checks.pdf#page5#chunk1', 'The disciplinary process relating to students.pdf#page7#chunk0', 'University of Cambridge student disciplinary procedures.pdf#page7#chunk0', 'CHAPTER I I.pdf#page31#chunk0', 'Guidance on post-results checks.pdf#page6#chunk2']","A student can appeal an examination result under the following circumstances:
+
+* If there was a procedural irregularity during the post-results check in the November 2021 exam series, including if Cambridge did not follow their own procedures correctly (SOURCE: Guidance on post-results checks.pdf#page5#chunk1).
+* If there is new evidence that was not submitted for good reason (SOURCE: The disciplinary process relating to students.pdf#page7#chunk0).
+* If the decision made by Cambridge was unreasonable (SOURCE: The disciplinary process relating to students.pdf#page7#chunk0).
+
+Note that these are the specific circumstances mentioned in the provided context, and may not be an exhaustive list of all possible reasons for appeal.",,
+What penalties or outcomes may result from proven academic misconduct?,300,50,bm25,5,11.202,"['Suspected academic misconduct.pdf#page4#chunk0', 'Suspected academic misconduct.pdf#page2#chunk0', 'The disciplinary process relating to students.pdf#page8#chunk1', 'The disciplinary process relating to students.pdf#page6#chunk1', 'Suspected academic misconduct.pdf#page7#chunk0']","According to the provided context, academic misconduct can result in various penalties or outcomes, including sanctions. The University outlines different types of academic misconduct in its Rules of Behaviour within the Student Disciplinary Framework, which includes plagiarism, collusion, contract cheating, self-plagiarism, cheating, fabrication, and falsification (SOURCE: Suspected academic misconduct.pdf#page2#chunk0).
+
+If a student is found to have committed academic misconduct, they may face penalties such as:
+
+* Loss of marks or credits
+* Failure in the assessment or module
+* Exclusion from further assessments or modules
+* Suspension or expulsion from the University
+
+It's worth noting that the process for investigating and acting on suspicions of academic misconduct involves careful interpretation of reports generated by text-matching software, and determining the accuracy, extent, significance, and seriousness of potential misconduct (SOURCE: Suspected academic misconduct.pdf#page4#chunk0).",,
+What guidance is provided regarding post-results checks and marks on scripts?,300,50,bm25,5,12.686,"['Guidance on post-results checks.pdf#page5#chunk0', 'Guidance on post-results checks.pdf#page1#chunk0', 'Guidance on post-results checks.pdf#page6#chunk2', 'Guidance on post-results checks.pdf#page7#chunk0', 'Enquiries about results, and marks on scripts.pdf#page5#chunk0']","Post-results checks provide an opportunity for centres to amend a candidate's grade or request a review of the grade awarded. This is stated on page 3 of the Guidance on post-results checks.pdf | file=Guidance on post-results checks.pdf | page=3:
+
+""Post-results checks Post-results checks provide an opportunity for you to amend a candidate’s grade or to request a review of the grade awarded.""
+
+As for marks on scripts, there is no information provided in the context about how marks are shown on scripts. However, it does mention that for the November 2021 series, we have not undertaken any marking of candidates' work for candidates who have been awarded school-assessed grades ( SOURCE: Guidance on post-results checks.pdf#page1#chunk0 | file=Guidance on post-results checks.pdf | page=1):
+
+""All our usual enquiries about results services involve a check of or reference to the marking or moderation of candidates’ work. For the November 2021 series, we have not undertaken any marking of candidates’ work for candidates who have been awarded school-assessed grades.""",,
+Summarize the main principles governing examinations at the University of Cambridge.,300,50,faiss,5,10.962,"['Cambridge Examination Regulations.pdf#page6#chunk0', 'Cambridge Examination Regulations.pdf#page5#chunk0', 'Cambridge Examination Regulations.pdf#page23#chunk0', 'STATUTES AND ORDINANCES.pdf#page10#chunk1', 'Cambridge Examination Regulations.pdf#page3#chunk0']","The main principles governing examinations at the University of Cambridge, as outlined in the Cambridge Examination Regulations.pdf#page6#chunk0 and page 5 of the same document, are based on six phases of the ""Cambridge Exams Cycle"" (SOURCE: Cambridge Examination Regulations.pdf#page6#chunk0). These phases include:
+
+1. Preparation
+2. Entries
+3. Coursework and moderation
+4. Before the exams
+5. Exam day
+6. Results and certificates
+
+The regulations also emphasize the importance of following these principles to ensure a fair and equal exam experience for all candidates worldwide (SOURCE: Cambridge Examination Regulations.pdf#page5#chunk0). Additionally, the handbook covers specific qualification groups, including Advanced, Upper Secondary, Primary Checkpoint, and Professional Development Qualifications (ibid.).
+
+I don't know based on the provided documents.",,
+What are the key responsibilities of students during examinations according to the regulations?,300,50,faiss,5,15.455,"['DEGREES, DIPLOMAS, AND OTHER QUALIFICATIONS.pdf#page55#chunk2', 'DEGREES, DIPLOMAS, AND OTHER QUALIFICATIONS.pdf#page21#chunk1', 'Cambridge Examination Regulations.pdf#page103#chunk0', 'Cambridge Examination Regulations.pdf#page85#chunk0', 'The disciplinary process relating to students.pdf#page5#chunk1']","According to the provided documents, there is no specific mention of key responsibilities of students during examinations in general terms. However, some regulations mention the following:
+
+* Students must achieve a pass mark in all four sections of the Examination (SOURCE: DEGREES, DIPLOMAS, AND OTHER QUALIFICATIONS.pdf#page55#chunk2)
+* No student's name shall appear on the list of successful candidates for the M.Ed. Examination unless the Degree Committee is satisfied that the student has diligently attended the course (SOURCE: DEGREES, DIPLOMAS, AND OTHER QUALIFICATIONS.pdf#page21#chunk1)
+
+It appears that these regulations are more related to the requirements for passing the examination and the attendance of students rather than their key responsibilities during examinations. 
+
+However, in another document, there is a specific instruction regarding exam day procedures (SOURCE: Cambridge Examination Regulations.pdf#page103#chunk0):
+
+* Students must collect all exam materials at the end of the exam (5.3.1)
+* Invigilators must sort answer scripts into the order on the attendance register, check that they have all the answer scripts and that candidates have used correct centre and candidate numbers, and place answer scripts in the script packet straight away and seal it in the exam room (5.3.1c)",,
+How does the University of Cambridge define academic misconduct?,300,50,faiss,5,16.302,"['CHAPTER I I.pdf#page83#chunk0', 'University of Cambridge academic misconduct.pdf#page24#chunk1', 'University of Cambridge student disciplinary procedures.pdf#page1#chunk1', 'Suspected academic misconduct.pdf#page2#chunk0', 'University of Cambridge academic misconduct.pdf#page1#chunk0']","According to the University of Cambridge's academic misconduct policy (University of Cambridge student disciplinary procedures.pdf#page1#chunk1 | file=University of Cambridge student disciplinary procedures.pdf | page=1), academic misconduct is defined as:
+
+""... (g) engage in any form of academic misconduct...""
+
+However, for a more detailed definition, we can refer to the University's Ordinance on Residence and Precincts of the University (Statutes and Ordinances, 2018, p. 175), which states that:
+
+""The precincts of the University shall be...and as including Madingley Hall and such other places about Cambridge as may from time to time be determined by Grace, or by such authority as may be provided by Grace, whether generally or with respect to particular persons or classes of persons.""
+
+But for a specific definition of academic misconduct, we can refer to another document (University of Cambridge student disciplinary procedures.pdf#page24#chunk1 | file=University of Cambridge student disciplinary procedures.pdf | page=24), which lists examples of academic misconduct:
+
+""...engage in any form of academic misconduct;... (h) forge, falsify or improperly use information to gain or attempt to gain an academic or personal advantage.""
+
+It appears that the University does not provide a comprehensive definition of academic misconduct in one document. Therefore, I will answer: ""I don't know based on the provided documents.""",,
+What actions are considered suspected academic misconduct during examinations?,300,50,faiss,5,8.852,"['University of Cambridge academic misconduct.pdf#page1#chunk0', 'University of Cambridge academic misconduct.pdf#page14#chunk1', 'Suspected academic misconduct.pdf#page2#chunk0', 'Suspected academic misconduct.pdf#page3#chunk0', 'University of Cambridge academic misconduct.pdf#page11#chunk1']","Actions considered suspected academic misconduct during examinations include:
+
+* A student in possession of unauthorized materials or electronic devices in an examination, even if seemingly accidental and where the student has not left the examination room during the examination (SOURCE: University of Cambridge academic misconduct.pdf#page14#chunk1).
+* Being found in an examination(s) with unauthorized materials/electronic devices where it appears the student had the intention to use them, or used them but where the student acknowledges their wrongdoing/the impact of academic misconduct (SOURCE: University of Cambridge academic misconduct.pdf#page14#chunk1).
+
+These actions may be subject to various sanctions as outlined in the guide.",,
+Describe the disciplinary process relating to students accused of academic misconduct.,300,50,faiss,5,16.514,"['University of Cambridge academic misconduct.pdf#page1#chunk0', 'University of Cambridge academic misconduct.pdf#page11#chunk1', 'Suspected academic misconduct.pdf#page2#chunk0', 'CHAPTER I I.pdf#page61#chunk0', 'CHAPTER I I.pdf#page84#chunk0']","The disciplinary process relating to students accused of academic misconduct involves the following steps:
+
+1. Investigation: The Chair of Examiners, Senior Examiner or Chair of the Degree Committee investigates suspected academic misconduct (SOURCE: University of Cambridge academic misconduct.pdf#page7#chunk0).
+2. Determining the outcome: After investigation, the outcome is determined by one of three options:
+	* a) If there is evidence that academic misconduct took place, but it was unintentional or the student did not know they were committing an offense, then decision a) should be chosen (SOURCE: University of Cambridge academic misconduct.pdf#page11#chunk1).
+	* b) If there is insufficient evidence that academic misconduct took place, but additional support around academic integrity would be helpful for the student, this can be specified but would be advisory (SOURCE: University of Cambridge academic misconduct.pdf#page11#chunk1).
+3. Sanctions: Chairs of Examiners, Senior Examiners and Chairs of Degree Committees are permitted to impose sanctions under paragraph 6.6, including:
+	* An educative session regarding academic integrity;
+	* A mark for the assessment that only reflects the parts of the assessment not affected by academic misconduct;
+	* A mark of 0 for the assessment affected by academic misconduct;
+	* An apology;
+	* A written reflection;
+	* Where re-sits are permitted by the course of study regulations, a re-sit assessment where the maximum mark permitted is a pass mark (SOURCE: University of Cambridge academic misconduct.pdf#page11#chunk1).",,
+What steps are involved in the examination review procedure?,300,50,faiss,5,11.313,"['University of Cambridge examination appeals.pdf#page7#chunk0', 'Examination Review Procedure.pdf#page1#chunk0', 'University of Cambridge examination appeals.pdf#page5#chunk2', 'University of Cambridge examination appeals.pdf#page6#chunk0', 'CHAPTER I I.pdf#page58#chunk2']","The examination review procedure involves the following steps:
+
+1. Receipt of the Request for Review form by the Candidate, normally within 28 calendar days of submitting it (University of Cambridge examination appeals.pdf#page7#chunk0).
+2. The Reviewer considers the request and may refer it back to the Examination Review Officer, the Postgraduate Committee, or the Examining Body for reconsideration (University of Cambridge examination appeals.pdf#page7#chunk0).
+3. The Reviewer's decision is made in writing, normally within 28 calendar days of submitting the Request for Review form, and includes reasons for the decision (University of Cambridge examination appeals.pdf#page7#chunk0).
+
+If the request for Review is upheld, the Examining Body may be required to re-examine the Candidate under conditions determined by the Reviewer (University of Cambridge examination appeals.pdf#page7#chunk0).",,
+What is the process for making an enquiry about examination results?,300,50,faiss,5,13.666,"['University of Cambridge examination appeals.pdf#page4#chunk1', 'Examination Review Procedure.pdf#page4#chunk1', 'Examination Review Procedure.pdf#page1#chunk0', 'University of Cambridge examination appeals.pdf#page5#chunk2', 'Cambridge Examination Regulations.pdf#page99#chunk1']","To make an enquiry about examination results, a candidate should submit the Examination Review form to OSCCA (Office of Students Complaints and Concerns Administration) within 28 calendar days of receiving notification of their Examination Results. The form must include the candidate's name, University Student Number, correspondence details, ground(s) of the request, full reasons for requesting reconsideration, any action taken to try and resolve the issue, all evidence they wish to be included in reconsidering their Examination Results, and the outcome they are hoping to obtain (Examination Review Procedure.pdf#page4#chunk1 | file=Examination Review Procedure.pdf | page=4).
+
+If a candidate wishes to request reconsideration of their examination results through an informal stage, they may do so by submitting irregularities before receiving their Examination Results or after receiving them if the Examiners have not previously considered the matter under this informal stage (Examination Review Procedure.pdf#page5#chunk1 | file=Examination Review Procedure.pdf | page=5).
+
+Note: The formal process for reconsideration of examination results is outlined in section 4 of the Examination Review Procedure (Examination Review Procedure.pdf#page4#chunk1 | file=Examination Review Procedure.pdf | page=4).",,
+Under what circumstances can a student appeal an examination result?,300,50,faiss,5,10.53,"['Guidance on post-results checks.pdf#page5#chunk1', 'University of Cambridge examination appeals.pdf#page1#chunk0', 'University of Cambridge examination appeals.pdf#page2#chunk0', 'CHAPTER I I.pdf#page39#chunk3', 'Guidance on post-results checks.pdf#page6#chunk1']","To appeal an examination result, a student must show they have a permitted reason for appeal. The only reasons that will be considered are that either:
+
+- the procedures were not followed correctly; or
+- the procedures are not consistent with published guidance.
+
+This is stated in Section 7 of the Cambridge Handbook (SOURCE: SOURCE: Guidance on post-results checks.pdf#page5#chunk1 | file=Guidance on post-results checks.pdf | page=5).
+
+The student must make a Stage 1 appeal within 28 days of the date when the outcome letter was uploaded to Direct (SOURCE: Guidance on post-results checks.pdf#page5#chunk1 | file=Guidance on post-results checks.pdf | page=5). 
+
+I don't know based on the provided documents if there are any other circumstances under which a student can appeal an examination result.",,
+What penalties or outcomes may result from proven academic misconduct?,300,50,faiss,5,18.634,"['University of Cambridge academic misconduct.pdf#page11#chunk1', 'Suspected academic misconduct.pdf#page2#chunk0', 'CHAPTER I I.pdf#page92#chunk1', 'CHAPTER I I.pdf#page84#chunk0', 'University of Cambridge academic misconduct.pdf#page11#chunk0']","Based on the provided context, potential penalties or outcomes from proven academic misconduct include:
+
+* An educative session regarding academic integrity (Source: University of Cambridge academic misconduct.pdf#page11#chunk1)
+* A mark for the assessment that only reflects the parts of the assessment not affected by academic misconduct (Source: University of Cambridge academic misconduct.pdf#page11#chunk1)
+* A mark of 0 for the assessment affected by academic misconduct (Source: University of Cambridge academic misconduct.pdf#page11#chunk1)
+* An apology (Source: University of Cambridge academic misconduct.pdf#page11#chunk1)
+* A written reflection (Source: University of Cambridge academic misconduct.pdf#page11#chunk1)
+* Re-sit assessment where the maximum mark permitted is a pass mark, where re-sits are permitted by the course of study regulations (Source: University of Cambridge academic misconduct.pdf#page11#chunk1)
+
+Additionally, in cases of Research Misconduct, the Responsible Person may impose one or more of the following actions:
+
+* A determination that Research Misconduct has not taken place, and the Complaint should be dismissed (Source: CHAPTER I I.pdf#page92#chunk1)
+* A determination that Research Misconduct has taken place such that it will be referred for consideration under the applicable University disciplinary procedure (Source: CHAPTER I I.pdf#page92#chunk1)
+* A determination that Research Misconduct has not taken place, but the evidence does indicate a lesser infraction or an honest error, which should be addressed through mentoring, education and training or other non-disciplinary approaches (Source: CHAPTER I I.pdf#page92#chunk1)",,
+What guidance is provided regarding post-results checks and marks on scripts?,300,50,faiss,5,20.43,"['Enquiries about results, and marks on scripts.pdf#page4#chunk0', 'Enquiries about results, and marks on scripts.pdf#page3#chunk0', 'Enquiries about results, and marks on scripts.pdf#page2#chunk2', 'Enquiries about results, and marks on scripts.pdf#page5#chunk0', 'Cambridge Examination Regulations.pdf#page130#chunk0']","According to the provided documents, post-results checks and marks on scripts are as follows:
+
+* First-time marking (SOURCE: Enquiries about results, and marks on scripts.pdf#page3#chunk0 | page=3): This is the mark that the first examiner gave to the candidate's work on the script.
+* Sampled for examiner monitoring (if applicable) (SOURCE: Enquiries about results, and marks on scripts.pdf#page3#chunk0 | page=3): If a script is reviewed by a supervising examiner, either the first-time mark will be confirmed, or the mark will change to the supervising examiner's mark.
+* Examiner scaling (if applicable) (SOURCE: Enquiries about results, and marks on scripts.pdf#page4#chunk0 | page=4): If an examiner's marking is consistently slightly more generous or severe than the agreed marking standard set out by the Principal Examiner, examiner scaling applies increases or decreases in marks to all scripts marked by that examiner.
+* Grade review (if applicable) (SOURCE: Enquiries about results, and marks on scripts.pdf#page4#chunk0 | page=4): Scripts are re-marked at grade review if the candidate is close to a grade threshold at syllabus level and also at risk for at least one other reason from our list of reasons to trigger a grade review.
+* Enquiry about results – review of marking service (if applicable) (SOURCE: Enquiries about results, and marks on scripts.pdf#page4#chunk0 | page=4): A reviewing examiner marks the script when a centre requests an enquiry about results review of marking service after results are issued.
+* Principal Examiner review (if applicable) (SOURCE: Enquiries about results, and marks on scripts.pdf#page4#chunk0 | page=4): The Principal Examiner checks and agrees or disagrees with any changes to a mark that they had awarded.
+
+These stages ensure that the same marking standard is applied throughout the marking process.",,
+Summarize the main principles governing examinations at the University of Cambridge.,800,150,bm25,5,11.495,"['University of Cambridge assessment marking regulations.pdf#page1#chunk0', 'CHAPTER I I.pdf#page59#chunk0', 'CHAPTER I I.pdf#page24#chunk1', 'CHAPTER I I.pdf#page25#chunk0', 'CHAPTER I I.pdf#page24#chunk0']","The main principles governing examinations at the University of Cambridge are:
+
+1. Explicit and clear guidelines must be issued by Faculty Boards or comparable authorities to examiners and assessors, outlining conventions and criteria for marking written papers and other work (p 251).2
+2. Marking standards for individual questions should include a clear identification and explanation of the ranges of marks available for each question, as well as a description of what is expected for different ranges of marks (1).
+3. The guidelines must be made explicit to examiners, supervisors, and students, and published on the web for accessibility (1).
+4. Faculty Boards or Degree Committees are responsible for ensuring consistency between years and between different sets of examiners through clear guidelines and criteria (1).
+5. Marking standards should encourage markers to use the full range of marks available, to assist in differentiation of candidates (1).
+
+References:
+2: 2018 Statutes & Ordinances p 251
+1: University of Cambridge assessment marking regulations.pdf#page1#chunk0",,
+What are the key responsibilities of students during examinations according to the regulations?,800,150,bm25,5,3.808,"['Cambridge Examination Regulations.pdf#page5#chunk0', 'The disciplinary process relating to students.pdf#page2#chunk0', 'Cambridge Examination Regulations.pdf#page7#chunk0', 'Cambridge Examination Regulations.pdf#page3#chunk0', 'University of Cambridge assessment marking regulations.pdf#page1#chunk0']",I don't know based on the provided documents.,,
+How does the University of Cambridge define academic misconduct?,800,150,bm25,5,5.296,"['University of Cambridge academic misconduct.pdf#page1#chunk0', 'CHAPTER I I.pdf#page83#chunk0', 'University of Cambridge academic misconduct.pdf#page18#chunk0', 'Suspected academic misconduct.pdf#page10#chunk0', 'CHAPTER I I.pdf#page28#chunk0']","According to the provided context, academic misconduct is not explicitly defined in this particular guide. However, it mentions that guidance relating to formative assessment is available on the University's Plagiarism and Academic Misconduct website (citation 2). Unfortunately, the definition of academic misconduct is not present in the snippet provided.
+
+I don't know based on the provided documents.",,
+What actions are considered suspected academic misconduct during examinations?,800,150,bm25,5,9.167,"['Suspected academic misconduct.pdf#page10#chunk0', 'Cambridge Examination Regulations.pdf#page114#chunk0', 'University of Cambridge academic misconduct.pdf#page1#chunk0', 'University of Cambridge academic misconduct.pdf#page18#chunk0', 'Suspected academic misconduct.pdf#page1#chunk0']","According to the provided context, suspected academic misconduct during examinations includes:
+
+* Minor breaches of academic misconduct, such as cases dismissed or minor breaches where an action was taken (SOURCE: Suspected academic misconduct.pdf#page10#chunk0 | file=Suspected academic misconduct.pdf | page=10)
+
+Note that this is based on information related to the ""Annual reporting on suspected cases of academic misconduct"" and does not provide a comprehensive list of all types of academic misconduct. If additional context or specific behaviors are required, it would be best to consult other sources or policies outside of the provided documents.
+
+Also, major breaches of academic misconduct that require referral to OSCCA may include instances such as plagiarism or collusion, but these specifics are not explicitly stated in the provided context (I don't know based on the provided documents).",,
+Describe the disciplinary process relating to students accused of academic misconduct.,800,150,bm25,5,15.248,"['University of Cambridge student disciplinary procedures.pdf#page28#chunk0', 'University of Cambridge student disciplinary procedures.pdf#page27#chunk0', 'Suspected academic misconduct.pdf#page1#chunk0', 'University of Cambridge academic misconduct.pdf#page20#chunk0', 'CHAPTER I I.pdf#page83#chunk0']","The disciplinary process relating to students accused of academic misconduct involves the following steps:
+
+1. An allegation is made against a student, which may be referred to the Student Discipline Officer (SOURCE: University of Cambridge student disciplinary procedures.pdf#page28#chunk0 | file=University of Cambridge student disciplinary procedures.pdf | page=28).
+2. The Student Discipline Officer assesses whether an investigation is necessary and decides whether to take no further action, impose a minor sanction, or refer the case to the Discipline Committee (SOURCE: University of Cambridge student disciplinary procedures.pdf#page28#chunk0 | file=University of Cambridge student disciplinary procedures.pdf | page=28).
+3. If an investigation is deemed necessary, it will be conducted by an Investigator, who will gather evidence and present a report to the Student Discipline Officer or the Discipline Committee (SOURCE: University of Cambridge student disciplinary procedures.pdf#page27#chunk0 | file=University of Cambridge student disciplinary procedures.pdf | page=27).
+4. The case may then be referred to the Discipline Committee, which will consider the evidence presented and make a decision on the outcome.
+
+It's worth noting that the process is designed to ensure fairness and transparency, with decisions being made in accordance with the University's discipline procedure (SOURCE: University of Cambridge student disciplinary procedures.pdf#page28#chunk0 | file=University of Cambridge student disciplinary procedures.pdf | page=28).",,
+What steps are involved in the examination review procedure?,800,150,bm25,5,13.697,"['Examination Review Procedure.pdf#page9#chunk0', 'University of Cambridge examination appeals.pdf#page8#chunk0', 'CHAPTER I I.pdf#page89#chunk0', 'CHAPTER I I.pdf#page65#chunk0', 'Guidance on post-results checks.pdf#page6#chunk0']","The steps involved in the examination review procedure are:
+
+1. The University processes a Candidate's personal data to decide what steps can be taken in response to their request.
+2. The University discloses personal data only to those who need to see it for conducting an investigation, responding, or determining/resolving a case (Examination Review Procedure.pdf#page9#chunk0 | file=Examination Review Procedure.pdf | page=9).
+3. Before notifying the Candidate's College Tutor or Graduate Tutor, the University seeks the Candidate's written consent (Source: Examination Review Procedure.pdf#page9#chunk0 | file=Examination Review Procedure.pdf | page=9, point 2).
+4. The University seeks explicit written consent before liaising with staff members regarding support and adjustments for disabled students (Source: Examination Review Procedure.pdf#page9#chunk0 | file=Examination Review Procedure.pdf | page=9, point 3).
+5. After completing the procedure, the request, documentation, and decisions are retained securely by the Head of OSCCA for six years (Source: Examination Review Procedure.pdf#page9#chunk0 | file=Examination Review Procedure.pdf | page=9, point 4).
+
+These steps are based on the provided context and policy document.",,
+What is the process for making an enquiry about examination results?,800,150,bm25,5,3.674,"['Enquiries about results, and marks on scripts.pdf#page2#chunk0', 'Enquiries about results, and marks on scripts.pdf#page4#chunk0', 'Guidance on post-results checks.pdf#page5#chunk0', 'Cambridge Examination Regulations.pdf#page144#chunk0', 'Cambridge Examination Regulations.pdf#page131#chunk0']",I don't know based on the provided documents.,,
+Under what circumstances can a student appeal an examination result?,800,150,bm25,5,10.172,"['University of Cambridge examination appeals.pdf#page2#chunk0', 'CHAPTER I I.pdf#page66#chunk0', 'The disciplinary process relating to students.pdf#page7#chunk0', 'CHAPTER I I.pdf#page56#chunk0', 'CHAPTER I I.pdf#page90#chunk0']","A student can appeal an examination result under the following circumstances:
+
+* A procedural irregularity in the examination process that has adversely impacted the candidate's Examination Results; 
+* Demonstrable bias or the perception of bias within the examination process;
+* Serious illness or other grave cause which has clearly impacted upon the examination itself and of which, for sufficient reason, the Examining Body were not aware (For Candidates for the degrees listed in the Schedule to this procedure);
+* The withdrawal of academic provision, which has had a demonstrable impact on the examination itself of which the Examining Board were not aware.
+
+(Note: These grounds are specified in Section 2.2 of the Examination Review Procedure – updated June 2023)
+
+SOURCE: University of Cambridge examination appeals.pdf#page2#chunk0 | file=University of Cambridge examination appeals.pdf | page=2",,
+What penalties or outcomes may result from proven academic misconduct?,800,150,bm25,5,8.433,"['The disciplinary process relating to students.pdf#page8#chunk0', 'Suspected academic misconduct.pdf#page6#chunk0', 'Suspected academic misconduct.pdf#page7#chunk0', 'Suspected academic misconduct.pdf#page4#chunk0', 'The disciplinary process relating to students.pdf#page6#chunk0']","According to the provided context, the penalties that may result from proven academic misconduct are not explicitly stated. However, it is mentioned in para 6.4 that the disciplinary process encompasses different lists of potential sanctions for academic and non-academic misconduct, but no specific examples or outcomes are provided.
+
+Regarding the outcome, it is proposed (para 9.3) that examples of breaches and the penalties that might be imposed could be included in the revised disciplinary process guidance, taking into account aggravating or mitigating features that could lead to lesser or more serious penalties.
+
+Therefore, I can only say: ""I don't know based on the provided documents.""",,
+What guidance is provided regarding post-results checks and marks on scripts?,800,150,bm25,5,13.661,"['Guidance on post-results checks.pdf#page5#chunk0', 'Guidance on post-results checks.pdf#page1#chunk0', 'Guidance on post-results checks.pdf#page6#chunk0', 'Guidance on post-results checks.pdf#page7#chunk0', 'Enquiries about results, and marks on scripts.pdf#page5#chunk0']","A Stage 1 appeal against post-results checks can be made to challenge if we have not followed our procedures for post-results checks correctly (Section 7.3 of the Cambridge Handbook). To make a Stage 1 appeal, you must show you have a permitted reason for appeal (Section 7.1.2) and the only reasons that will be considered are that either: - we did not follow the procedures we developed for the post-results checks in the November 2021 exam series correctly; or - our procedures are not consistent with our published guidance for school-assessed grades.
+
+To make a Stage 1 appeal, complete Appeals – Form 2 (available from the ‘Support Materials’ section of Direct) and fully explain the reason for the appeal (Section 7.3). If you wish to make an appeal, this must be done within 28 days of the date when we uploaded the outcome letter for your post-results check to Direct.
+
+[ SOURCE: Guidance on post-results checks.pdf#page5#chunk0 | file=Guidance on post-results checks.pdf | page=5",,
+Summarize the main principles governing examinations at the University of Cambridge.,800,150,faiss,5,6.417,"['Cambridge Examination Regulations.pdf#page6#chunk0', 'Cambridge Examination Regulations.pdf#page5#chunk0', 'Cambridge Examination Regulations.pdf#page23#chunk0', 'Cambridge Examination Regulations.pdf#page3#chunk0', 'Cambridge Examination Regulations.pdf#page165#chunk0']","I don't know based on the provided documents. The context only describes the Cambridge Exams Cycle, which outlines six phases of the exam process, but does not mention any specific principles governing examinations at the University of Cambridge. 
+
+However, if we try to infer some general information, it seems that the University of Cambridge has a structured approach to exams with clear phases and responsibilities for exam officers. The context also mentions support for exams officers, internal assessment, and examination procedures, but these are not explicitly stated as principles governing examinations.",,
+What are the key responsibilities of students during examinations according to the regulations?,800,150,faiss,5,8.346,"['Cambridge Examination Regulations.pdf#page103#chunk0', 'Cambridge Examination Regulations.pdf#page85#chunk0', 'Cambridge Examination Regulations.pdf#page92#chunk0', 'Examination Review Procedure.pdf#page2#chunk0', 'Cambridge Examination Regulations.pdf#page121#chunk0']","The key responsibilities of students during examinations according to the regulations are not explicitly stated in the provided context. The context provides information on the responsibilities of invigilators and centre staff, but does not mention specific responsibilities for students.
+
+However, one section mentions that ""Nobody is allowed to remove scripts from the exam room if they do not have permission"" (SOURCE: #page103#chunk0 | file=Cambridge Examination Regulations.pdf | page=103), which implies that students should not leave the exam room with their scripts without permission.",,
+How does the University of Cambridge define academic misconduct?,800,150,faiss,5,5.917,"['CHAPTER I I.pdf#page83#chunk0', 'Suspected academic misconduct.pdf#page2#chunk0', 'University of Cambridge academic misconduct.pdf#page1#chunk0', 'CHAPTER I I.pdf#page84#chunk0', 'University of Cambridge academic misconduct.pdf#page3#chunk0']","The University of Cambridge defines academic misconduct in its ""Guidance on Academic Practice"" document. According to Section 3, ""Academic Misconduct"", it states that:
+
+""A student is expected to carry out their studies with honesty and integrity and not engage in any form of misconduct.""
+
+Further, the document lists various forms of academic misconduct, including:
+
+* Plagiarism (p. 8) 
+* Collusion (p. 9)
+* Cheating (p. 10)
+
+The full text can be found at [1].
+
+[1] University of Cambridge, Guidance on Academic Practice (2022), Section 3, ""Academic Misconduct"".",,
+What actions are considered suspected academic misconduct during examinations?,800,150,faiss,5,7.303,"['University of Cambridge academic misconduct.pdf#page1#chunk0', 'Suspected academic misconduct.pdf#page2#chunk0', 'Suspected academic misconduct.pdf#page3#chunk0', 'University of Cambridge academic misconduct.pdf#page3#chunk0', 'University of Cambridge academic misconduct.pdf#page7#chunk0']","Actions considered suspected academic misconduct during examinations include:
+
+* Plagiarism and other forms of intellectual property infringement (citation: SOURCE 2 See the document “Plagiarism and good academic practice: notes for Supervisors, Directors of Studies and Tutors”)
+* Collusion between students (citations not explicitly mentioned in provided context, but see citation from page 3)
+* Cheating during exams (citation: I don't know based on the provided documents)
+
+Please note that the document only provides a general outline of academic misconduct and does not specifically list all possible actions considered suspected academic misconduct.",,
+Describe the disciplinary process relating to students accused of academic misconduct.,800,150,faiss,5,18.687,"['University of Cambridge academic misconduct.pdf#page1#chunk0', 'Suspected academic misconduct.pdf#page2#chunk0', 'CHAPTER I I.pdf#page61#chunk0', 'CHAPTER I I.pdf#page84#chunk0', 'University of Cambridge academic misconduct.pdf#page3#chunk0']","According to the University of Cambridge's academic misconduct guide (SOURCE: University of Cambridge academic misconduct.pdf#page1#chunk0 | file=University of Cambridge academic misconduct.pdf | page=1), the disciplinary process relating to students accused of academic misconduct is as follows:
+
+* A Chair of Examiners, Senior Examiner or Chair of the Degree Committee has responsibility for investigating academic misconduct and determining the outcome of the investigation (SOURCE: University of Cambridge academic misconduct.pdf#page1#chunk0 | file=University of Cambridge academic misconduct.pdf | page=1)
+* The guide explains what action to take where academic misconduct is suspected and is in line with the University's Student Disciplinary Procedure (the Procedure) (SOURCE: University of Cambridge academic misconduct.pdf#page1#chunk0 | file=University of Cambridge academic misconduct.pdf | page=1)
+* The process involves investigating suspected academic misconduct, determining the outcome following investigation, and reporting outcomes to the final examiners' / Degree Committee meeting (SOURCE: University of Cambridge academic misconduct.pdf#page1#chunk0 | file=University of Cambridge academic misconduct.pdf | page=1)
+
+The guide also provides a flowchart for handling suspected academic misconduct (SOURCE: University of Cambridge academic misconduct.pdf#page2#chunk0), and outlines the steps involved in investigating and responding to suspicions of academic misconduct, including:
+* Defining academic misconduct (SOURCE: University of Cambridge academic misconduct.pdf#page3#chunk0)
+* Taking action where academic misconduct is suspected (SOURCE: University of Cambridge academic misconduct.pdf#page6#chunk0)
+* Investigating suspected academic misconduct (SOURCE: University of Cambridge academic misconduct.pdf#page7#chunk0)
+* Determining the outcome following investigation (SOURCE: University of Cambridge academic misconduct.pdf#page11#chunk0)
+* Reporting outcomes to the final examiners' / Degree Committee meeting (SOURCE: University of Cambridge academic misconduct.pdf#page18#chunk0)",,
+What steps are involved in the examination review procedure?,800,150,faiss,5,12.53,"['University of Cambridge examination appeals.pdf#page7#chunk0', 'Examination Review Procedure.pdf#page1#chunk0', 'University of Cambridge examination appeals.pdf#page6#chunk0', 'CHAPTER I I.pdf#page58#chunk0', 'University of Cambridge examination appeals.pdf#page1#chunk0']","The steps involved in the examination review procedure are:
+
+* The Reviewer considers the request for Review and decides whether to uphold it, in whole or in part (University of Cambridge examination appeals.pdf#page7#chunk0).
+* If upheld, the Reviewer may refer the request back to the Examination Review Officer, the Postgraduate Committee, and/or the Examining Body for reconsideration (University of Cambridge examination appeals.pdf#page7#chunk0).
+* The Reviewer may also require the Examiners to re-examine the candidate, or require new Examiners to examine the candidate (University of Cambridge examination appeals.pdf#page7#chunk0).
+* In some cases, the Reviewer may permit the Candidate to submit a revised dissertation or other assessment, or require one or more additional Examiners to make an independent report on the work submitted by the Candidate (University of Cambridge examination appeals.pdf#page7#chunk0).
+
+The Reviewer's decision is typically made in writing and sent to the Candidate within 28 calendar days of submitting the Request for Review form (University of Cambridge examination appeals.pdf#page7#chunk0).",,
+What is the process for making an enquiry about examination results?,800,150,faiss,5,11.599,"['Examination Review Procedure.pdf#page1#chunk0', 'University of Cambridge examination appeals.pdf#page1#chunk0', 'Cambridge Examination Regulations.pdf#page133#chunk0', 'Examination Review Procedure.pdf#page2#chunk0', 'University of Cambridge examination appeals.pdf#page8#chunk0']","To make an enquiry about examination results, follow these steps:
+
+1. Check if your request is eligible for the reconsideration stage (Examination Review Procedure.pdf#page1#chunk0 | file=Examination Review Procedure.pdf | page=1)
+2. Submit a formal request to OSCCA or the Student Registry, stating the grounds for reconsideration (University of Cambridge examination appeals.pdf#page1#chunk0 | file=University of Cambridge examination appeals.pdf | page=1)
+3. A Case Handler will determine whether your request is eligible and conduct an investigation under the Reconsideration of Examination Results stage.
+
+Please note that there may be an informal preliminary stage available for requests regarding irregularities in the examination process (Examination Review Procedure.pdf#page1#chunk0 | file=Examination Review Procedure.pdf | page=1).
+
+I don't know based on the provided documents.",,
+Under what circumstances can a student appeal an examination result?,800,150,faiss,5,12.108,"['University of Cambridge examination appeals.pdf#page1#chunk0', 'University of Cambridge examination appeals.pdf#page2#chunk0', 'Guidance on post-results checks.pdf#page4#chunk0', 'CHAPTER I I.pdf#page56#chunk0', 'University of Cambridge examination appeals.pdf#page3#chunk0']","A student can appeal an examination result if they believe that there has been a procedural irregularity in the marking and assessment process. According to the Examination Review Procedure, a student may request a review of their examination results if they have reason to believe that there was a significant error or irregularity in the procedures followed by the examiners (SOURCE: University of Cambridge examination appeals.pdf#page1#chunk0 | file=University of Cambridge examination appeals.pdf | page=1).
+
+In particular, a student can appeal an examination result on the following grounds:
+
+* A procedural irregularity that may have affected their mark
+* The application of incorrect criteria in marking or assessing their work
+* Failure to follow established procedures in the assessment and moderation process
+
+A student should submit their request for review in writing to the Case Handler, who will determine whether the request is eligible for investigation. If the Case Handler decides that a review is warranted, an Examination Review Officer (or a member of the Board of Graduate Studies) will conduct the review and make a decision on whether to uphold or dismiss the appeal.
+
+The student should note that they must submit their request for review within 5 working days from receiving the notification of examination results.",,
+What penalties or outcomes may result from proven academic misconduct?,800,150,faiss,5,9.759,"['Suspected academic misconduct.pdf#page2#chunk0', 'CHAPTER I I.pdf#page84#chunk0', 'University of Cambridge academic misconduct.pdf#page11#chunk0', 'The disciplinary process relating to students.pdf#page3#chunk0', 'University of Cambridge academic misconduct.pdf#page14#chunk0']","Academic misconduct can result in a range of penalties and outcomes, including sanctions outlined by the University's Student Disciplinary Framework. The University states that ""All types of academic misconduct can result in sanctions"" (Suspected academic misconduct.pdf#page2#chunk0).
+
+Possible outcomes may include:
+
+* Failure to meet the minimum requirements for passing an assessment or module
+* Grade reduction or loss
+* Exclusion from a programme or institution (Source: Suspected academic misconduct.pdf#page2#chunk0)
+* Further investigation and potential disciplinary action (Source: Suspected academic misconduct.pdf#page2#chunk0)
+
+Note that the University may also take into account the student's intent, and that ""academic misconduct can occur without the deliberate intention to deceive"" (Suspected academic misconduct.pdf#page2#chunk0).",,
+What guidance is provided regarding post-results checks and marks on scripts?,800,150,faiss,5,11.415,"['Enquiries about results, and marks on scripts.pdf#page4#chunk0', 'Enquiries about results, and marks on scripts.pdf#page3#chunk0', 'Enquiries about results, and marks on scripts.pdf#page5#chunk0', 'Cambridge Examination Regulations.pdf#page130#chunk0', 'Enquiries about results, and marks on scripts.pdf#page1#chunk0']","The guidance provided regarding post-results checks and marks on scripts states that candidates' scripts will show marks at each stage of the marking process, including the mark given by the reviewing examiner at the enquiry about results stage. The final mark awarded to the script may not be the same as the mark listed on the first page of the script.
+
+For scripts marked on-screen, the Candidate Marks Report lists the candidate's marks at each stage of the marking process (Enquiries about results, and marks on scripts.pdf#page4#chunk0).
+
+For scripts marked on paper, different examiners' marks will be written in different colours, and the marks that appear on the script are those given by examiners for the work on the script at the different stages of the marking process (Enquiries about results, and marks on scripts.pdf#page3#chunk0).",,
